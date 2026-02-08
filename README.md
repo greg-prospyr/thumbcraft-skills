@@ -7,7 +7,7 @@ Agent skills for [Thumbnail Creator](https://app.thumbcraft.io) - AI-powered You
 ### Claude Code / Claude Desktop
 
 ```bash
-npx skills add thumbcraft/skills
+npx skills add greg-prospyr/thumbcraft-skills
 ```
 
 Or add to your Claude Desktop config:
@@ -71,7 +71,7 @@ Generate AI-powered YouTube thumbnails with:
 ## Support
 
 - [Help Center](https://app.thumbcraft.io/contact)
-- [GitHub Issues](https://github.com/thumbcraft/skills/issues)
+- [GitHub Issues](https://github.com/greg-prospyr/thumbcraft-skills/issues)
 
 ## License
 
